@@ -25,23 +25,23 @@ First, a list of URLs that we use:<br>
 This page describe the steps necessary to take in order to prepare the local developer environment.
  1. Install Ruby 1.8.7
  1. Install Node.js
- 1. Run "npm install -g yo" . This is a framework for creating/building/running Node projects. It uses:
+ 1. Run "_npm install -g yo_" . This is a framework for creating/building/running Node projects. It uses:
   1. Yeoman for creating new files. 
   1. Grunt for building
   1. Bower for front end dependencie
- 1. Run "npm install -g generator-angular"
+ 1. Run "_npm install -g generator-angular_"
   1. This will install Yeoman's Angular generator that we use for the project. 
   1. yo angular:controller SomeName
   1. yo angular:view somePage
   1. yo angular:service SomeService
  1. Go to "lergo-ri" and 
-  1. Run "npm install" (This will install the dependencies for the project using "Node Package Manager". (npm))
-  1. Run "git submodule init"
-  1. Run "git submodule update"
+  1. Run "_npm install_" (This will install the dependencies for the project using "Node Package Manager". (npm))
+  1. Run "_git submodule init_"
+  1. Run "_git submodule update_"
  1. Go to "lergo-ui" 
-  1. Run "gem install compass --version 0.12.2" (version 0.12.2 is important as later versions have an error on Windows!)
-  1. Run "npm install" 
-  1. Run "bower install" (Just like npm install but for front-end dependencies)
+  1. Run "_gem install compass --version 0.12.2_" (version 0.12.2 is important as later versions have an error on Windows!)
+  1. Run "_npm install_" 
+  1. Run "_bower install_" (Just like npm install but for front-end dependencies)
  1. Install mongodb
   1. Make sure mongodb in running when you work. 
 
@@ -49,9 +49,9 @@ This page describe the steps necessary to take in order to prepare the local dev
 ### Running from command line ###
  1. Install Node
  1. Go to project lergo-ri. 
- 1. Run command "node server.js" 
+ 1. Run command "_node server.js_" 
  1. Go to project lergo-ui
- 1. Run the command "grunt server"
+ 1. Run the command "_grunt server_"
 
 ### Running from IDE ###
 #### Running from Intellij ####
