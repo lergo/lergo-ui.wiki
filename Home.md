@@ -17,8 +17,8 @@ First, a list of URLs that we use:<br>
 ## Contributing to LerGo ##
  1. Make sure to have accounts on GitHub and Jira.
  1. Clone [LerGo UI](https://github.com/lergo/lergo-ui.git) and [the backend](https://github.com/lergo/lergo-ri.git)
- 1. Prepare the environment (see below).
- 1. Run the code (see below).
+ 1. Prepare the environment (see [below](#prepare-the-environment)).
+ 1. Run the code (see [below](#run-the-code)).
  1. Once you're ready to fire, grab a ticket from Jira and get going :smiley:
 
 ## Prepare the Environment ##
