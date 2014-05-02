@@ -11,5 +11,6 @@ First, a list of URLs that we use:<br>
  1. Version Control: We manage our code in GitHub, here are the repositories: [LerGo Frontend](https://github.com/lergo/lergo-ui) and [LerGo Backend](https://github.com/lergo/lergo-ri). The main page can be found [here](https://github.com/lergo).
  1. Issue Tracking: We manage the project's issues at [Jira](https://lergoedu.atlassian.net/secure/Dashboard.jspa).
  1. CI: The projects is continuously integrated using [CloudBees](http://www.lergodev.info/#/public/about).
+ 1. Discussions: Handled in [Google Groups](https://groups.google.com/forum/#!forum/lergo-dev).
  1. Some project sensitive information is documented in http://wiki.lergodev.info. You'll have to request permissions in order to read that, there we certificates and etc.
 
