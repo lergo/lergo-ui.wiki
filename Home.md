@@ -1,7 +1,15 @@
 # LerGo #
 
-Hello, developers of LerGo.
-This page will describe the necessary steps one should make in order to become a LerGo developer.
+Welcome, LerGo developers!
+
+This page will describe the necessary steps one should make in order to become a LerGo developer.<br>
 Please don't hesitate to ask questions, suggest improvements, or even improve by yourself, this or any other page in this wiki.
 
+## Important URLs ##
+First, a list of URLs that we use:<br>
+ 1. The live website is http://www.lergo.org.
+ 1. Version Control: We manage our code in GitHub, here are the repositories: [LerGo Frontend](https://github.com/lergo/lergo-ui) and [LerGo Backend](https://github.com/lergo/lergo-ri). The main page can be found [here](https://github.com/lergo).
+ 1. Issue Tracking: We manage the project's issues at [Jira](https://lergoedu.atlassian.net/secure/Dashboard.jspa).
+ 1. CI: The projects is continuously integrated using [CloudBees](http://www.lergodev.info/#/public/about).
+ 1. Some project sensitive information is documented in http://wiki.lergodev.info. You'll have to request permissions in order to read that, there we certificates and etc.
 
