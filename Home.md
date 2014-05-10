@@ -40,6 +40,18 @@ This page describe the steps necessary to take in order to prepare the local dev
   1. Run "_npm install_" (This will install the dependencies for the project using "Node Package Manager". (npm))
   1. Run "_git submodule init_"
   1. Run "_git submodule update_"
+  1. Under lergo-ri, create file "_meConf.js_" under "_conf/dev_" (so it would be "_lergo-ri/conf/dev/meConf.js_", with the following sample content (fill in the necessary details):
+```
+exports.cookieSessionSecret = 'Some arbitrary string that will be used as a session secret';
+exports.dbUrl = 'mongodb://localhost';
+exports.email = {
+    'service': 'Gmail',
+    'auth': {
+        'user': 'username@gmail.com',
+        'pass': 'password'
+    }
+};
+```
  1. Go to "lergo-ui" 
   1. Run "_gem install compass --version 0.12.2_" (version 0.12.2 is important as later versions have an error on Windows!)
   1. Run "_npm install_" 
