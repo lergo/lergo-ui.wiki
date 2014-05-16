@@ -8,7 +8,7 @@ Please don't hesitate to ask questions, suggest improvements, or even improve by
 ## Important URLs ##
 First, a list of URLs that we use:<br>
  1. The **live website** is http://www.lergo.org. Make sure to have a user in the system.
- 1. **Version Control**: We manage our code on GitHub, here are the repositories: [LerGo Frontend](https://github.com/lergo/lergo-ui) and [LerGo Backend](https://github.com/lergo/lergo-ri). The main page can be found [here](https://github.com/lergo).
+ 1. **Version Control**: We manage our code on GitHub, here are the repositories: [LerGO Frontend](https://github.com/lergo/lergo-ui) and [LerGO Backend](https://github.com/lergo/lergo-ri). The main page can be found [here](https://github.com/lergo).
  1. **Issue Tracking**: We manage the project's issues on [JIRA](https://lergoedu.atlassian.net/browse/LERGO/?selectedTab=com.atlassian.jira.jira-projects-plugin:summary-panel). If you don't have a user, create one [here](https://www.google.com/url?q=https%3A%2F%2Fid.atlassian.com%2Fprofile%2FsignUp.action%3Fapplication%3Dmac%26continue%3Dhttps%3A%2F%2Fmy.atlassian.com&sa=D&sntz=1&usg=AFrqEzdX34p_HrTY8ctrZ5_MTwrNY7PROA).
  1. **CI**: The projects is continuously integrated using [CloudBees](http://www.lergodev.info/#/public/about). Instructions to connecting to the CI machine can be found [here](https://sites.google.com/site/lergodevwiki/home).
  1. **Discussions**: Handled with [Google Groups](https://groups.google.com/forum/#!forum/lergo-dev).
