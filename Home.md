@@ -19,7 +19,7 @@ First, a list of URLs that we use:<br>
  1. Fork and clone [LerGo UI](https://github.com/lergo/lergo-ui.git) and [the backend](https://github.com/lergo/lergo-ri.git) (Check the detailed instructions in "Prepare the Environment").
  1. Prepare the environment (see [below](#prepare-the-environment)).
  1. Run the code (see [below](#run-the-code)).
- 1. We are using [git-flow](http://danielkummer.github.io/git-flow-cheatsheet/) to manage the code life cycle. The feature branch should be named by the convention "lergo-XX-description", where "XX" is the Jira issue #, eg. "[lergo-49-user-forgets-pass](https://lergoedu.atlassian.net/browse/LERGO-49)".
+ 1. We are using [git-flow](http://danielkummer.github.io/git-flow-cheatsheet/) to manage the code life cycle. The feature branch should be named by the convention "lergo-XX-description", where "XX" is the JIRA issue #, eg. "[lergo-49-user-forgets-pass](https://lergoedu.atlassian.net/browse/LERGO-49)".
  1. Once you're ready to fire, grab a ticket from JIRA and get going :smiley:
  1. Done coding? Issue a pull request and we will integrate your code.
 
