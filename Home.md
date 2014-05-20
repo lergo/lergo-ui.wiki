@@ -44,14 +44,22 @@ This page describe the steps necessary to take in order to prepare the local dev
 ```
 exports.cookieSessionSecret = 'Some arbitrary string that will be used as a session secret';
 exports.dbUrl = 'mongodb://localhost';
-exports.email = {
-    'service': 'Gmail',
-    'auth': {
-        'user': 'username@gmail.com',
-        'pass': 'password'
-    }
+'emailConfService' : 'Gmail',
+'emailConfUser' : 'username@gmail.com',
+'emailConfPass' : 'DummyPassword'
 };
 ```
+**IMPORTANT NOTE**: The configuration is subject to changes, so if you get an error in the form of:
+```
+/home/ubuntu/lergo/lergo-ri/backend/managers/ConfManager.js:76
+                        throw new Error('undefined configuration [' + i + ']');
+                              ^
+Error: undefined configuration [emailConfService]
+    at Object.<anonymous> (/home/ubuntu/lergo/lergo-ri/backend/managers/ConfManager.js:76:10)
+    at Module._compile (module.js:456:26)
+```
+Then check the current property names of the variable _privateConfiguration_ in the file _ConfManager.js_, and match them in meConf.js.
+The email and password aren't really used right now, so you can fill in some garbage.
  1. Go to "lergo-ui" 
   1. Run "_gem uninstall sass_" (We first uninstall sass so compass would install an older version of sass. See [this Stack Overflow discussion](http://stackoverflow.com/questions/21079342/cant-use-compass-after-installing-it))
   1. Run "_gem install compass --version 0.12.2_" (version 0.12.2 is important as later versions have an error on Windows!)
