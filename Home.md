@@ -21,6 +21,7 @@ First, a list of URLs that we use:<br>
  1. Run the code (see [below](#run-the-code)).
  1. We are using [git-flow](http://danielkummer.github.io/git-flow-cheatsheet/) to manage the code life cycle. The feature branch should be named by the convention "lergo-XX-description", where "XX" is the JIRA issue #, eg. "[lergo-49-user-forgets-pass](https://lergoedu.atlassian.net/browse/LERGO-49)".
  1. Once you're ready to fire, grab a ticket from JIRA and get going :smiley:
+ 1. Don't forget to follow [our coding guidelines](#coding-guidelines) :point_up:.
  1. Done coding? Issue a pull request and we will integrate your code.
 
 ## Prepare the Environment ##
@@ -84,3 +85,8 @@ The email and password aren't really used right now, so you can fill in some gar
  1. Point to node executable if needed
  1. Point to server.js file. 
  1. Run "play". 
+
+## Coding Guidelines ##
+ 1. Please adhere to conventions.
+ 2. Have your code thoroughly tested.
+ 3. **Strings**: All static strings should be internationalized, even if you only "translate" them to English. To see examples, look at the files in _lergo-ui/app/translations_, and one of the HTML files which uses the translations (ie. _{{ 'some.object.path.and.property' | i18n }}_). If you choose to leave out certain languages, please report the missing languages in the pull request.
