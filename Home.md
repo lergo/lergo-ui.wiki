@@ -2,7 +2,7 @@
 
 Welcome, LerGO developers!
 
-This page will describe the necessary steps one should make in order to become a LerGO developer.<br>
+This page will describe the necessary steps one should make in order to become a LerGO volunteer developer.<br>
 Please don't hesitate to ask questions, suggest improvements, or even improve by yourself, this or any other page in this wiki.
 
 ## Important URLs ##
