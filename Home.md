@@ -93,6 +93,6 @@ The email and password aren't really used right now, so you can fill in some gar
  3. **Strings**: All static strings should be internationalized, even if you only "translate" them to English. To see examples, look at the files in _lergo-ui/app/translations_, and one of the HTML files which uses the translations (ie. _{{ 'some.object.path.and.property' | i18n }}_). If you choose to leave out certain languages, please report the missing languages in the pull request.
 
 ## License ##
-* LerGO is an open-source educational project, run by the nonprofit organisation LerGO-Educate Yourself (R.A.) and developed under the the [GPL v2 license](http://www.gnu.org/licenses/gpl-2.0.html).
-* By contributing code, you acknowledge that you are aware that this is an open source project, and that the contributed changes were either developed by yourself or is under open source license of MIT or GPL v2.     * In case you need to import a component from other projects licensed under another Free and Open Source, or Free Culture, licenses, please specify the details of their licensing information in those components.
-* More details can be found at license.txt.
+* LerGO is an open-source educational project, run by the nonprofit organisation LerGO-Educate Yourself (R.A.) and developed under the the [GPL v2 license](http://www.gnu.org/licenses/gpl-2.0.html). The LICENSE.txt file explains LerGO's license.
+* By contributing code, you acknowledge that you are aware that this is an open source project, and that the contributed changes were either developed by yourself or is under open source license of MIT or GPL v2.     
+* In case you need to import a component from other projects licensed under another Free and Open Source, or Free Culture, licenses, please specify the details of their licensing information in those components.
