@@ -88,10 +88,11 @@ The email and password aren't really used right now, so you can fill in some gar
  1. Run "play". 
 
 ## Coding Guidelines ##
- 1. Please adhere to conventions.
- 2. Have your code thoroughly tested.
- 3. **Strings**: All static strings should be internationalized, even if you only "translate" them to English. To see examples, look at the files in _lergo-ui/app/translations_, and one of the HTML files which uses the translations (ie. _{{ 'some.object.path.and.property' | i18n }}_). If you choose to leave out certain languages, please report the missing languages in the pull request.
-4. Follow open source development guidelines  - see below under [License](#Liense) 
+1. Please adhere to conventions.
+2. Follow open source development guidelines  - see below under [License](#License). 
+3. Have your code thoroughly tested.
+4. **Strings**: All static strings should be internationalized, even if you only "translate" them to English. To see examples, look at the files in _lergo-ui/app/translations_, and one of the HTML files which uses the translations (ie. _{{ 'some.object.path.and.property' | i18n }}_). If you choose to leave out certain languages, please report the missing languages in the pull request.
+
 
 ## License ##
 * LerGO is an open-source educational project, run by the nonprofit organisation LerGO-Educate Yourself (R.A.) and developed under the the [GPL v2 license](http://www.gnu.org/licenses/gpl-2.0.html). The LICENSE.txt file explains LerGO's license.
