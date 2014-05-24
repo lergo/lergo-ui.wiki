@@ -62,7 +62,7 @@ Error: undefined configuration [emailConfService]
 Then check the current property names of the variable _privateConfiguration_ in the file _ConfManager.js_, and match them in meConf.js.
 The email and password aren't really used right now, so you can fill in some garbage.
  1. Go to "lergo-ui" 
-  1. Run "_gem uninstall sass_" (We first uninstall sass so compass would install an older version of sass. See [this Stack Overflow discussion](http://stackoverflow.com/questions/21079342/cant-use-compass-after-installing-it))
+  1. Run "_gem uninstall sass_" and then "_gem install sass --version 3.2.18_" (We first uninstall sass so compass would install an older version of sass. See [this Stack Overflow discussion](http://stackoverflow.com/questions/21079342/cant-use-compass-after-installing-it))
   1. Run "_gem install compass --version 0.12.2_" (version 0.12.2 is important as later versions have an error on Windows!)
   1. Run "_npm install_" 
   1. Run "_bower install_" (Just like npm install but for front-end dependencies)
