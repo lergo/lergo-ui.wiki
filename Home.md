@@ -45,10 +45,9 @@ This page describe the steps necessary to take in order to prepare the local dev
 ```
 exports.cookieSessionSecret = 'Some arbitrary string that will be used as a session secret';
 exports.dbUrl = 'mongodb://localhost';
-'emailConfService' : 'Gmail',
-'emailConfUser' : 'username@gmail.com',
-'emailConfPass' : 'DummyPassword'
-};
+exports.emailConfService = 'Gmail';
+exports.emailConfUser =  'username@gmail.com';
+exports.emailConfPass = 'DummyPassword';
 ```
 **IMPORTANT NOTE**: The configuration is subject to changes, so if you get an error in the form of:
 ```
