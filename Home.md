@@ -39,6 +39,7 @@ This page describe the steps necessary to take in order to prepare the local dev
   1. yo angular:service SomeService
  1. Go to "lergo-ri" and 
   1. Run "_npm install_" (This will install the dependencies for the project using "Node Package Manager". (npm))
+  1. Run "_npm uninstall express_" and then "_npm install express@3.8.0_" (Downgrade Express).
   1. Run "_git submodule init_"
   1. Run "_git submodule update_"
   1. Under lergo-ri, create file "_meConf.js_" under "_conf/dev_" (so it would be "_lergo-ri/conf/dev/meConf.js_", with the following sample content (fill in the necessary details):
