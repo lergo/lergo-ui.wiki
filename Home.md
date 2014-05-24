@@ -23,7 +23,8 @@ First, a list of URLs that we use:<br>
  1. We are using [git-flow](http://danielkummer.github.io/git-flow-cheatsheet/) to manage the code life cycle. The feature branch should be named by the convention "lergo-XX-description", where "XX" is the JIRA issue #, eg. "[lergo-49-user-forgets-pass](https://lergoedu.atlassian.net/browse/LERGO-49)".
  1. Once you're ready to fire, grab a ticket from JIRA and get going :smiley:
  1. Don't forget to follow [our coding guidelines](#coding-guidelines) :point_up:.
- 1. Please note that LerGO operates under the GPL v2 license. By contributing code, you acknowledge that you are aware that this is an open source project, and that the contributed changes were either developed by yourself or is under open source license of MIT or GPL v2.
+ 1. Please note that LerGO operates under the GPL v2 license. By contributing code, you acknowledge that you are aware that this is an open source project, and that the contributed changes were either developed by yourself or is under open source license of MIT or GPL v2. 
+1. In case you need to import a component from other projects licensed under another Free and Open Source, or Free Culture, licenses, please specify the details of their licensing information in those components.
  1. Done coding? Issue a pull request and we will integrate your code.
 
 ## Prepare the Environment ##
