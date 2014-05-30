@@ -43,6 +43,7 @@ This page describe the steps necessary to take in order to prepare the local dev
   1. Run "_npm uninstall express_" and then "_npm install express@3.8.0_" (Downgrade Express).
   1. Run "_git submodule init_"
   1. Run "_git submodule update_"
+  1. Under lergo-ri, create file "_me.json_" under "_conf/dev_" (so it would be "_lergo-ri/conf/dev/me.json_", with content similar to the file "_conf/prod.json_". Fill in the necessary details.
   1. Under lergo-ri, create file "_meConf.js_" under "_conf/dev_" (so it would be "_lergo-ri/conf/dev/meConf.js_", with the following sample content (fill in the necessary details):
 ```
 exports.cookieSessionSecret = 'Some arbitrary string that will be used as a session secret';
@@ -62,6 +63,7 @@ Error: undefined configuration [emailConfService]
 ```
 Then check the current property names of the variable _privateConfiguration_ in the file _ConfManager.js_, and match them in meConf.js.
 The email and password aren't really used right now, so you can fill in some garbage.
+
  1. Go to "lergo-ui" 
   1. Run "_gem uninstall sass_" and then "_gem install sass --version 3.2.18_" (We first uninstall sass so compass would install an older version of sass. See [this Stack Overflow discussion](http://stackoverflow.com/questions/21079342/cant-use-compass-after-installing-it))
   1. Run "_gem install compass --version 0.12.2_" (version 0.12.2 is important as later versions have an error on Windows!)
