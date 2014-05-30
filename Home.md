@@ -43,7 +43,7 @@ This page describe the steps necessary to take in order to prepare the local dev
   1. Run "_npm uninstall express_" and then "_npm install express@3.8.0_" (Downgrade Express).
   1. Run "_git submodule init_"
   1. Run "_git submodule update_"
-  1. Under lergo-ri, create file "_me.json_" under "_conf/dev_" (so it would be "_lergo-ri/conf/dev/me.json_", with content similar to the file "_conf/prod.json_". Fill in the necessary details.
+  1. Under lergo-ri, create file "_me.json_" under "_conf/dev_" (so it would be "_lergo-ri/conf/dev/me.json_", with content similar to the file "_conf/prod.json_". Fill in the necessary details. Note that except for dbUrl, all the variables don't really matter, so you can fill whatever you want (e.g., ```hmacKey: "blabla"```).
   1. Under lergo-ri, create file "_meConf.js_" under "_conf/dev_" (so it would be "_lergo-ri/conf/dev/meConf.js_", with the following sample content (fill in the necessary details):
 ```
 exports.cookieSessionSecret = 'Some arbitrary string that will be used as a session secret';
