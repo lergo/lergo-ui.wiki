@@ -70,7 +70,7 @@ The email and password aren't really used right now, so you can fill in some gar
   1. Run "_npm install_" 
   1. Run "_bower install_" (Just like npm install but for front-end dependencies)
  1. Install mongodb
-  1. Make sure mongodb in running when you work. 
+  1. Make sure mongodb in running when you work (execute ```mongod```, you might need to create _/data/db_ or _C:\data\db_ before that). 
 
 ## Run the code ##
 ### Running from command line ###
