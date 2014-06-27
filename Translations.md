@@ -14,6 +14,6 @@ __WARNING__: The steps completely override the translation file in the codebase,
 1. In the main view, find the language you want to handle.
 1. Click its gray "Download" button.
 1. A window will pop-up. In the "Format" select box, choose "Nested JSON (.json)".
-1. Click "Download", save the file to the translation directory, diff, commit and push.
+1. Click "Download", save the file to the translation directory, sanity diff, commit (add new files if needed) and push.
 
 
