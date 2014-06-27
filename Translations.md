@@ -16,4 +16,14 @@ __WARNING__: The steps completely override the translation file in the codebase,
 1. A window will pop-up. In the "Format" select box, choose "Nested JSON (.json)".
 1. Click "Download", save the file to the translation directory, sanity diff, commit (add new files if needed) and push.
 
+### Uploading a new language file (or how to add news keys)
+These steps describe how to upload (or override) a language file to PhraseApp. They can also be used to create new keys, because if the language file contains a key that doesn't exist in PhraseApp, it will be automatically created for all languages.
+
+1. Go to [LerGO's page in PhraseApp](https://phraseapp.com/projects/lergo/locales).
+1. Click the gray "Upload File" button on the left.
+1. Click "Choose File", and choose your file.
+1. In "Format", choose "Nested JSON (.json)".
+1. In "Locale", choose an existing one if you override, or create a new one if it's the first time you add this language to PhraseApp.
+1. Under "Options" (click), choose "Update translations".
+1. Click "Import" and view the stats.
 
