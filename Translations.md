@@ -27,3 +27,8 @@ These steps describe how to upload (or override) a language file to PhraseApp. T
 1. Under "Options" (click), choose "Update translations".
 1. Click "Import" and view the stats.
 
+### Adding a single key using PhraseApp interface ###
+1. Go to https://phraseapp.com/projects/lergo/translation_keys (or click "Keys" in the top navigation bar in PhraseApp).
+1. Click the green "Add Key" button.
+1. In the name field, please fill "someKey.path", and in the Description and Default translation please fill the English translation.
+1. Save
