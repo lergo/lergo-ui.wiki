@@ -27,12 +27,12 @@ First, a list of URLs that we use:<br>
 
 ## Prepare the Environment ##
 This page describe the steps necessary to take in order to prepare the local developer environment.
- 1. Install Ruby 1.8.7
+ 1. Install Ruby 1.8.7 (required for compass)
  1. Install Node.js
  1. Run "_npm install -g yo_" . This is a framework for creating/building/running Node projects. It uses:
   1. Yeoman for creating new files. 
   1. Grunt for building
-  1. Bower for front end dependencie
+  1. Bower for front end dependencies
  1. Run "_npm install -g generator-angular_"
   1. This will install Yeoman's Angular generator that we use for the project. 
   1. yo angular:controller SomeName
