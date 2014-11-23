@@ -1,7 +1,7 @@
 # LerGO #
 
 Welcome, LerGO developers!<br>
-LerGO is an open-source educational project, developed under the the [GPL v2 license](http://www.gnu.org/licenses/gpl-2.0.html).
+LerGO is an open-source educational project, developed under the the [AGPL v3 license](http://www.gnu.org/licenses/agpl.html).
 
 This page will describe the necessary steps one should make in order to become a LerGO volunteer developer.<br>
 Please don't hesitate to ask questions, suggest improvements, or even improve by yourself, this or any other page in this wiki.
